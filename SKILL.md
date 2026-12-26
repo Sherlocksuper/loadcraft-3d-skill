@@ -7,7 +7,7 @@ description: 3D container loading calculator, native two-stage palletization opt
 
 本 Skill 内置零依赖本地 3D 物理装箱求解器（`scripts/loadcraft.mjs`，纯 Node 18+，无需 `npm install`），严格校验**内径、门洞净空、底部支撑率（≥80%）、堆叠承重、最大层数、贴地约束、分批卸货顺序与三维重心（COG）**，并生成可直接打开的 **LoadCraft 3D 交互预览链接**。
 
-> **铁律（严禁心算）**：严禁凭感觉估算装柜数量、托盘数、容积率或用“总体积 ÷ 柜子容积”粗算！必须将货物整理为 JSON 或直接传入 CSV/TSV（原生兼容 LoadCraft / EasyCargo / Goodloading / 装箱大师表头、`L×W×H` 合并尺寸列及 `Total Weight` 列）后调用本地求解器 `scripts/loadcraft.mjs` 计算，所有数字必须直接来自求解器输出。
+> **铁律（严禁心算）**：严禁凭感觉估算装柜数量、托盘数、容积率或用“总体积 ÷ 柜子容积”粗算！`scripts/loadcraft.mjs` **原生零依赖直读 `.xlsx` / `.csv` / `.tsv` / `.json`**（自动扫描多工作表、跳过标题/合计行、兼容 LoadCraft / EasyCargo / Goodloading / 装箱大师表头、`L×W×H` 合并尺寸列及 `Total Weight` 列）。用户发来 `.xlsx` 文件时**直接传 `--input <file.xlsx>` 调用即可，无需用 Python 转 CSV**，所有数字必须直接来自求解器输出。
 
 ---
 
@@ -135,7 +135,7 @@ description: 3D container loading calculator, native two-stage palletization opt
 
 | 参数 | 说明 | 默认值 |
 |---|---|---|
-| `--input <file>` | 货物 JSON 或 CSV/TSV 文件路径（`-` 表示 stdin） | 必填（或用 `--demo`） |
+| `--input <file>` | 货物 `.xlsx` / `.csv` / `.tsv` / `.json` 文件路径（原生零依赖直读 Excel，`-` 表示 stdin） | 必填（或用 `--demo`） |
 | `--demo <id>` | 内置演示：`ecommerce-40hq` / `machinery-20gp` / `bulk-multi-40hq` | 无 |
 | `--container <code\|id>` | `[pack]` 指定柜型，如 `40HQ`、`20GP`、`9.6m` | `40HQ` |
 | `--containers <list>` | `[compare]` 参与对比的柜型列表 | `20GP,40GP,40HQ` |
