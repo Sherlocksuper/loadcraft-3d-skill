@@ -1,0 +1,111 @@
+{
+  "label": "跨境家居家电 Q2 出口混装订单（721箱 / 73 CBM）",
+  "items": [
+    {
+      "skuCode": "HM-101",
+      "name": "实木电视柜（重件贴地）",
+      "lengthCm": 120,
+      "widthCm": 55,
+      "heightCm": 50,
+      "weightKg": 38,
+      "quantity": 36,
+      "rotation": "upright",
+      "stackable": true,
+      "maxTopLoadKg": 200,
+      "floorOnly": true,
+      "priority": 1
+    },
+    {
+      "skuCode": "AP-201",
+      "name": "智能空气炸锅 4台装出口箱",
+      "lengthCm": 64,
+      "widthCm": 44,
+      "heightCm": 42,
+      "weightKg": 14.5,
+      "quantity": 145,
+      "rotation": "upright",
+      "stackable": true,
+      "maxTopLoadKg": 110,
+      "priority": 1
+    },
+    {
+      "skuCode": "AP-202",
+      "name": "无线立式吸尘器标准箱",
+      "lengthCm": 74,
+      "widthCm": 38,
+      "heightCm": 36,
+      "weightKg": 12.0,
+      "quantity": 130,
+      "rotation": "upright",
+      "stackable": true,
+      "maxTopLoadKg": 95,
+      "priority": 1
+    },
+    {
+      "skuCode": "AP-203",
+      "name": "家用浓缩咖啡机彩盒箱",
+      "lengthCm": 52,
+      "widthCm": 40,
+      "heightCm": 38,
+      "weightKg": 13.2,
+      "quantity": 120,
+      "rotation": "upright",
+      "stackable": true,
+      "maxTopLoadKg": 90,
+      "priority": 1
+    },
+    {
+      "skuCode": "KT-301",
+      "name": "陶瓷餐具礼盒（易碎限压）",
+      "lengthCm": 46,
+      "widthCm": 38,
+      "heightCm": 32,
+      "weightKg": 11.5,
+      "quantity": 100,
+      "rotation": "upright",
+      "stackable": true,
+      "maxTopLoadKg": 36,
+      "maxStackLayers": 4,
+      "priority": 1
+    },
+    {
+      "skuCode": "ST-401",
+      "name": "折叠收纳箱 6只装",
+      "lengthCm": 58,
+      "widthCm": 42,
+      "heightCm": 40,
+      "weightKg": 8.5,
+      "quantity": 90,
+      "rotation": "all",
+      "stackable": true,
+      "maxTopLoadKg": 60,
+      "priority": 2
+    },
+    {
+      "skuCode": "LT-501",
+      "name": "落地灯玻璃灯罩（顶部禁压）",
+      "lengthCm": 62,
+      "widthCm": 38,
+      "heightCm": 36,
+      "weightKg": 7.2,
+      "quantity": 20,
+      "rotation": "upright",
+      "stackable": false,
+      "maxTopLoadKg": 0,
+      "priority": 2
+    },
+    {
+      "skuCode": "TX-601",
+      "name": "纯棉床上四件套出口箱",
+      "lengthCm": 52,
+      "widthCm": 40,
+      "heightCm": 34,
+      "weightKg": 9.6,
+      "quantity": 80,
+      "rotation": "all",
+      "stackable": true,
+      "maxTopLoadKg": 55,
+      "priority": 2
+    }
+  ]
+}
